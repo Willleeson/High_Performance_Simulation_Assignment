@@ -1,0 +1,5 @@
+from_state,Free,Standard,Premium,Cancelled
+Free,3980,613,141,266
+Standard,196,3288,295,221
+Premium,25,58,876,41
+Cancelled,190,0,0,1810
